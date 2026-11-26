@@ -1,0 +1,6 @@
+Flask
+pytesseract
+opencv-python-headless
+Pillow
+pytest
+gunicorn
